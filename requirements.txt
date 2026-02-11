@@ -1,0 +1,4 @@
+streamlit  #used to create user interface
+python-dotenv
+langchain-community
+langchain-groq
